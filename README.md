@@ -1,6 +1,6 @@
 # Autodesk APS MCP Server
 
-MCP server (stdio) for Cursor: offline APS API reference plus optional **read-only live** GETs when `.env` credentials are set.
+MCP server (stdio): offline APS API reference plus optional **read-only live** GETs when `.env` credentials are set.
 
 **Catalog snapshot:** 2025-04-01 — last refresh of `data/*.json`.
 
@@ -69,3 +69,5 @@ aps_live.py    Allowlisted live GET
 data/          Offline endpoint JSON
 tests/
 ```
+
+<img width="2776" height="1666" alt="Screenshot 2026-10-15 132938" src="https://github.com/user-attachments/assets/933425ee-e651-4731-85c8-d0f7439d26fc" />
